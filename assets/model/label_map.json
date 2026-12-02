@@ -1,0 +1,14 @@
+{
+  "healthy": 0,
+  "bacterial_spot": 1,
+  "early_blight": 2,
+  "late_blight": 3,
+  "leaf_mold": 4,
+  "septoria_leaf_spot": 5,
+  "spider_mites": 6,
+  "target_spot": 7,
+  "mosaic_virus": 8,
+  "yellow_leaf_curl": 9,
+  "powdery_mildew": 10,
+  "bacterial_wilt": 11
+}

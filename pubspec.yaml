@@ -1,0 +1,37 @@
+name: leafruit_greeneye
+description: "Your AI-powered plant health companion"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  image_picker: ^1.0.4
+  fl_chart: ^0.65.0
+  intl: ^0.18.1
+  shared_preferences: ^2.2.2
+  camera: ^0.10.0+1
+  path_provider: ^2.0.0
+  tflite_flutter: ^0.11.0
+  image: ^4.0.15
+
+dependency_overrides:
+  win32: ^5.5.4
+  archive: ^3.6.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/model/disease_model.tflite
+    - assets/model/label_map.json
